@@ -1,0 +1,46 @@
+# Gradle
+.gradle/
+**/build/
+!src/**/build/
+gradle-app.setting
+*.iml
+
+# Local config (contains SDK path — machine-specific)
+local.properties
+
+# IDE
+.idea/
+*.iws
+*.ipr
+
+# Kotlin
+.kotlin/
+
+# Android
+captures/
+.externalNativeBuild/
+.cxx/
+
+# macOS
+.DS_Store
+
+# iOS / Xcode
+xcuserdata/
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Node (CocoaPods tooling)
+node_modules/
+
+# Signing & secrets
+*.keystore
+*.jks
+google-services.json
+GoogleService-Info.plist
